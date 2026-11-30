@@ -1,0 +1,11 @@
+{
+  "name": "tesseract-demand-agent",
+  "version": "1.0.0",
+  "main": "agent.js",
+  "scripts": {
+    "start": "node agent.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
